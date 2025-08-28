@@ -102,7 +102,6 @@ celerybeat.pid
 *.sage.py
 
 # Environments
-.env
 .venv
 env/
 venv/
@@ -196,7 +195,6 @@ $RECYCLE.BIN/
 .nfs*
 
 # IDE
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -213,3 +211,4 @@ node_modules/
 out/
 .vercel
 *.tsbuildinfo
+config.bat
